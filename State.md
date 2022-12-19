@@ -1,18 +1,19 @@
 ## State
 ```json
+
 {
-  “routes”: [
+  "routes": [
     {
-      “name”: “home”,
-      “arguments”: {}
+      "name": "home",
+      "arguments": {}
     },
     {
-      “name”: “tabs”,
-      “arguments”: {}
-    } ,
+      "name": "tabs",
+      "arguments": {}
+    },
     {
-      “name”: “about”,
-      “arguments”: {}
+      "name": "about",
+      "arguments": {}
     }
   ]
 }
