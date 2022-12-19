@@ -25,7 +25,7 @@
 abstract class Routes {
   Routes._();
   RouteSettings<void> home() => HomeRoute();
-  RouteSettings<void> tabs() => TabsRoute();
+  RouteSettings<void> tabs([String current]) => TabsRoute(current);
   RouteSettings<void> about(String title) => AboutRoute(title: title});
 }
 ```
