@@ -22,8 +22,15 @@
 ## Routes
 ```dart
 <Route, PageBuilder>{
-  home: ScreenBuilder(),
-  tabs: IndexedBuilder(),
-  about: DialogBuilder(),
+  home: ScreenBuilder(
+    (context, arguments) => …
+  ),
+  tabs: IndexedBuilder (
+    tabs: [],
+    (context, tab, child) => …
+  ),
+  about: DialogBuilder (
+    (context, arguments) => …
+  ),
 }
 ```
