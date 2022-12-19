@@ -26,7 +26,7 @@
     (context, arguments) => HomeScreen(),
   ),
   tabs: IndexedBuilder(
-    (context, tabs, current, child) => TabsScreen(current: current, child: child),
+    (context, current, child) => TabsScreen(current: current, child: child),
   ),
   about: DialogBuilder(
     (context, arguments) => AboutDialog(title: arguments[‘title’]! as String),
