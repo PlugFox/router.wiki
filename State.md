@@ -114,12 +114,22 @@ state.push(Routes.settings);
 state.pop();
 
 // Mutate root state
-// state.navigate<T extends Navigation>(
+// state.change<T extends Navigation>(
 //   NestedState<T> Function(MNestedState<T>) mutation,
 //   [NavigationRoute<T> nestedNavigator = const RootNavigator()]
 // );
 // e.g. mutate root state
-state.mutable((MutableRootState state) => state..routes=[…]);
+state.change((MutableRootState state) => state..routes=[…]);
 // e.g. mutate nested navigators state
-state.mutable((MutableIndexedState state) => state..current=…, Routes.tabs);
+state.change((MutableIndexedState state) => state..current=…, Routes.tabs);
+```
+
+## State attributes
+```dart
+Сhangeable (Change, Push, Pop), Mutable, Indexed, Root
+```
+
+## Router controller attributes
+```dart
+Changeable (Change, Push, Pop)
 ```
