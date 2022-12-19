@@ -114,7 +114,12 @@ state.push(Routes.settings);
 state.pop();
 
 // Mutate root state
-// state.navigate<T extends NavigationRoute>(State Function(State) mutation, [T navigator]);
+// state.navigate<T extends Navigation>(
+//   NestedState<T> Function(NestedState<T>) mutation,
+//   [NavigationRoute<T> nestedNavigator = const RootNavigator()]
+// );
+// e.g. mutate root state
+state.navigate((RootState state) => state.copyWith(…));
 // e.g. mutate nested navigators state
-state.navigate<T extends NavigationRoute>((IndexedState state) => , Routes.tabs);
+state.navigate((IndexedState state) => state.copyWith(…), Routes.tabs);
 ```
