@@ -117,7 +117,7 @@ state.push(Routes.settings);
 // e.g. Add to active nested navigation stack if exist
 state.push(Routes.settings, Routes.tabs)
 
-// Pop from active navigation
+// Pop from active navigation stack
 // e.g. pop
 state.pop();
 
