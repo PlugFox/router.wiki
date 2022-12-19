@@ -23,14 +23,13 @@
 ```dart
 <Route, PageBuilder>{
   home: ScreenBuilder(
-    (context, arguments) => …
+    (context, arguments) => HomeScreen(),
   ),
   tabs: IndexedBuilder(
-    tabs: [shop, basket, account],
-    (context, tab, child) => …
+    (context, tabs, current, child) => TabsScreen(current: current, child: child),
   ),
   about: DialogBuilder(
-    (context, arguments) => …
+    (context, arguments) => AboutDialog(title: arguments[‘title’]! as String),
   ),
 }
 ```
