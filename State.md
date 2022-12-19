@@ -78,9 +78,10 @@
 @sealed
 abstract class Routes {
   Routes._();
-  RouteSettings<void> home() => HomeRoute();
-  RouteSettings<void> tabs([String current]) => TabsRoute(current);
-  RouteSettings<void> about(String title) => AboutRoute(title: title});
+  RouteSettings home() => HomeRoute();
+  RouteSettings tabs([String current]) => TabsRoute(current);
+  RouteSettings settings(String title) => SettingsRoute(title: title});
+  RouteSettings about(String title) => AboutRoute(title: title});
 }
 ```
 
