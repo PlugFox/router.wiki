@@ -30,7 +30,7 @@ abstract class Routes {
 }
 ```
 
-# Page builder
+## Page builder
 ```dart
 Map<Type, PageBuilder> $routes = <Type, PageBuilder>{
   HomePage: ScreenBuilder(
