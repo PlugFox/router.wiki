@@ -131,5 +131,5 @@ state.change((MutableIndexedState state) => state..current=…, Routes.tabs);
 
 ## Router controller attributes
 ```dart
-Changeable (Change, Push, Pop)
+Сhangeable (Change, Push, Pop) - shortcats to root state
 ```
