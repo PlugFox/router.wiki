@@ -24,25 +24,24 @@
 @sealed
 abstract class Routes {
   Routes._();
-  Page<void> custom(String name, Map<String, Object?> arguments);
-  Page<void> home() => Page(‘home’);
-  Page<void> tabs() => Page(‘tabs’);
-  Page<void> about(String title) => Page(‘about’, {‘title’: title});
+  Page<void> home() => HomePage();
+  Page<void> tabs() => TabsPage();
+  Page<void> about(String title) => AboutPage(title: title});
 }
 ```
 
 # Page builder
 ```dart
-Map<Route, PageBuilder> $routes = <Route, PageBuilder>{
-  ‘home’: ScreenBuilder(
+Map<Type, PageBuilder> $routes = <Type, PageBuilder>{
+  HomePage: ScreenBuilder(
     (context, arguments) => HomeScreen(),
     transition: Default,
   ),
-  ‘tabs’: IndexedBuilder(
+  TabsPage: IndexedBuilder(
     (context, current, child) => TabsScreen(current: current, child: child),
     transition: Material,
   ),
-  ‘about’: DialogBuilder(
+  AboutPage: DialogBuilder(
     (context, arguments) => AboutDialog(title: arguments[‘title’]! as String),
     transition: Cupertino,
   ),
