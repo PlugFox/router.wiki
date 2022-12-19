@@ -21,5 +21,9 @@
 
 ## Routes
 ```dart
-
+{
+  ‘home’: ScreenBuilder(),
+  ‘tabs’: IndexedBuilder(),
+  ‘about’: DialogBuilder(),
+}
 ```
