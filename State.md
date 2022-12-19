@@ -119,7 +119,7 @@ state.pop();
 //   [NavigationRoute<T> nestedNavigator = const RootNavigator()]
 // );
 // e.g. mutate root state
-state.navigate((MutableRootState state) => state..routes=[…]);
+state.mutable((MutableRootState state) => state..routes=[…]);
 // e.g. mutate nested navigators state
-state.navigate((MutableIndexedState state) => state..current=…, Routes.tabs);
+state.mutable((MutableIndexedState state) => state..current=…, Routes.tabs);
 ```
