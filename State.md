@@ -4,7 +4,7 @@
   "routes": [
     {
       "name": "home",
-      "arguments": {}
+      "arguments": null
     },
     {
       "name": "tabs",
@@ -14,7 +14,7 @@
           "shop": [
             {
               "name": "shop",
-              "arguments": {}
+              "arguments": null
             },
             {
               "name": "category",
@@ -39,25 +39,29 @@
           "basket": [
             {
               "name": "basket",
-              "arguments": {}
+              "arguments": null
             },
             {
               "name": "checkout",
-              "arguments": {}
+              "arguments": null
             }
           ],
           "account": [
             {
               "name": "my_account",
-              "arguments": {}
+              "arguments": null
             },
             {
               "name": "orders",
-              "arguments": {}
+              "arguments": null
             }
           ]
         }
       }
+    },
+    {
+      "name": "settings",
+      "arguments": null
     },
     {
       "name": "about",
