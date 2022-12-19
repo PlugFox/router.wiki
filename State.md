@@ -25,9 +25,9 @@
 abstract class Routes {
   Routes._();
   Page<void> custom(String name, Map<String, Object?> arguments);
-  Page<void> home() => ScreenPage(‘home’);
-  Page<void> tabs() => IndexedPage(‘tabs’);
-  Page<void> about(String title) => DialogPage(‘about’, {‘title’: title});
+  Page<void> home() => Page(‘home’);
+  Page<void> tabs() => Page(‘tabs’);
+  Page<void> about(String title) => Page(‘about’, {‘title’: title});
 }
 ```
 
