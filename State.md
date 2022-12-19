@@ -25,11 +25,11 @@
   home: ScreenBuilder(
     (context, arguments) => …
   ),
-  tabs: IndexedBuilder (
-    tabs: [],
+  tabs: IndexedBuilder(
+    tabs: [shop, basket, account],
     (context, tab, child) => …
   ),
-  about: DialogBuilder (
+  about: DialogBuilder(
     (context, arguments) => …
   ),
 }
