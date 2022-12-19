@@ -107,7 +107,7 @@ Map<Route, PageBuilder> $routes = <Type, PageBuilder>{
 
 ## State mutation
 ```dart
-// Add new route on top of current
+// Add new route on top of current navigation
 // state.push<T extends Navigation>(
 //   Route,
 //   [NavigationRoute<T> nestedNavigator = const RootNavigator()]
@@ -117,11 +117,11 @@ state.push(Routes.settings);
 // e.g. Add to active nested navigation stack if exist
 state.push(Routes.settings, Routes.tabs)
 
-
+// Pop from active navigation
 // e.g. pop
 state.pop();
 
-// Mutate root state
+// Mutate state
 // state.change<T extends Navigation>(
 //   NestedState<T> Function(MNestedState<T>) mutation,
 //   [NavigationRoute<T> nestedNavigator = const RootNavigator()]
