@@ -1,6 +1,5 @@
 ## State
 ```json
-
 {
   "routes": [
     {
@@ -9,11 +8,62 @@
     },
     {
       "name": "tabs",
-      "arguments": {}
+      "arguments": {
+        "current": "account",
+        "stack": {
+          "shop": [
+            {
+              "name": "shop",
+              "arguments": {}
+            },
+            {
+              "name": "category",
+              "arguments": {
+                "id": "electronics"
+              }
+            },
+            {
+              "name": "category",
+              "arguments": {
+                "id": "smartphones"
+              }
+            },
+            {
+              "name": "product",
+              "arguments": {
+                "id": 123,
+                "title": "iPhone 10"
+              }
+            }
+          ],
+          "basket": [
+            {
+              "name": "basket",
+              "arguments": {}
+            },
+            {
+              "name": "checkout",
+              "arguments": {}
+            }
+          ],
+          "account": [
+            {
+              "name": "my_account",
+              "arguments": {}
+            },
+            {
+              "name": "orders",
+              "arguments": {}
+            }
+          ]
+        }
+      }
     },
     {
       "name": "about",
-      "arguments": {}
+      "arguments": {
+        "title": "Example"
+      }
     }
   ]
 }
