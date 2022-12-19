@@ -1,4 +1,4 @@
-## State
+## State as json
 ```json
 {
   "routes": [
@@ -78,27 +78,41 @@
 @sealed
 abstract class Routes {
   Routes._();
-  RouteSettings home() => HomeRoute();
-  RouteSettings tabs([String current]) => TabsRoute(current);
-  RouteSettings settings(String title) => SettingsRoute(title: title});
-  RouteSettings about(String title) => AboutRoute(title: title});
+  static const HomeRoute get home = HomeRoute(); // RouteSettings call();
+  static const TabsRoute get tabs = TabsRoute(); // RouteSettings call([String current])
+  static const SettingsRoute settings = SettingsRoute(); // RouteSettings call()
+  static const AboutRoute about = AboutRoute(); // RouteSettings call({required String title})
+
+  static Map<Route, PageBuilder> get $routes => …
 }
 ```
 
 ## Page builder
 ```dart
-Map<Type, PageBuilder> $routes = <Type, PageBuilder>{
-  HomeRoute: ScreenBuilder(
+Map<Route, PageBuilder> $routes = <Type, PageBuilder>{
+  Routes.home: ScreenBuilder(
     (context, arguments) => HomeScreen(),
     transition: Default,
   ),
-  TabsRoute: IndexedBuilder(
+  Routes.tabs: IndexedBuilder(
     (context, current, child) => TabsScreen(current: current, child: child),
     transition: Material,
   ),
-  AboutRoute: DialogBuilder(
+  Routes.settings: DialogBuilder(
     (context, arguments) => AboutDialog(title: arguments[‘title’]! as String),
     transition: Cupertino,
   ),
 }
+```
+
+## State mutation
+```dart
+// Add top route
+state.push(Routes.settings());
+
+// Pop
+state.pop();
+
+// Mutate
+state.update<TabsRoute>
 ```
