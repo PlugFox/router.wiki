@@ -1,3 +1,5 @@
+Different encoders: zlib, base64, json, url
+
 ```dart
 /// Converts between [String] and [RouteState].
 @internal
