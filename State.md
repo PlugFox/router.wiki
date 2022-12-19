@@ -107,8 +107,16 @@ Map<Route, PageBuilder> $routes = <Type, PageBuilder>{
 
 ## State mutation
 ```dart
-// e.g. Add top route
+// Add new route on top of current
+// state.push<T extends Navigation>(
+//   Route,
+//   [NavigationRoute<T> nestedNavigator = const RootNavigator()]
+// );
+// e.g. Add to top route
 state.push(Routes.settings);
+// e.g. Add to active nested navigation stack if exist
+state.push(Routes.settings, Routes.tabs)
+
 
 // e.g. pop
 state.pop();
@@ -126,10 +134,10 @@ state.change((MutableIndexedState state) => state..current=…, Routes.tabs);
 
 ## State attributes
 ```dart
-Сhangeable (Change, Push, Pop), Mutable, Indexed, Root
+СhangeableRoute (Change, Push, Pop), MutableRoute, IndexedRoute, RootRoot, NavigationStackRoute
 ```
 
 ## Router controller attributes
 ```dart
-Сhangeable (Change, Push, Pop) - shortcats to root state
+СhangeableRoute (Change, Push, Pop) - shortcats to root state
 ```
