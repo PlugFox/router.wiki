@@ -1,7 +1,7 @@
 ## State
 ```json
 {
-  routes: [
+  “routes”: [
     {
       “name”: “home”,
       “arguments”: {}
