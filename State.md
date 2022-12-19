@@ -107,12 +107,14 @@ Map<Route, PageBuilder> $routes = <Type, PageBuilder>{
 
 ## State mutation
 ```dart
-// Add top route
-state.push(Routes.settings());
+// e.g. Add top route
+state.push(Routes.settings);
 
-// Pop
+// e.g. pop
 state.pop();
 
-// Mutate
-state.update<TabsRoute>
+// Mutate root state
+// state.navigate<T extends NavigationRoute>(State Function(State) mutation, [T navigator]);
+// e.g. mutate nested navigators state
+state.navigate<T extends NavigationRoute>((IndexedState state) => , Routes.tabs);
 ```
