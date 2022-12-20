@@ -113,9 +113,9 @@ Map<Route, PageBuilder> $routes = <Type, PageBuilder>{
 //   [NavigationRoute<T> nestedNavigator = const RootNavigator()]
 // );
 // e.g. Add to top route
-state.push(Routes.settings);
+state.push(Routes.settings());
 // e.g. Add to active nested navigation stack if exist
-state.push(Routes.settings, Routes.tabs)
+state.push(Routes.product(id: 123), Routes.tabs)
 
 // Pop from active navigation stack
 // e.g. pop
