@@ -128,7 +128,7 @@ state.pop();
 // );
 // e.g. mutate root state
 state.change((MutableRootState state) => state..routes=[…]);
-// e.g. mutate nested navigators state
+// e.g. mutate nested navigators state (resolved through type inference)
 state.change((MutableIndexedState state) => state..current=…, Routes.tabs);
 ```
 
