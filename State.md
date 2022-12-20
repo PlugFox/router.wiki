@@ -1,7 +1,7 @@
 ## Serialization
 
-`location` - active route
-`state` - inner protobuf
+`location` - active route  
+`state` - inner state with protobufs  
 
 ## State as json
 ```json
