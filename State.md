@@ -82,6 +82,7 @@ abstract class Routes {
   static const TabsRoute get tabs = TabsRoute(); // RouteSettings call([String current])
   static const SettingsRoute settings = SettingsRoute(); // RouteSettings call()
   static const AboutRoute about = AboutRoute(); // RouteSettings call({required String title})
+  static const ProductRoute about = ProductRoute(); // RouteSettings call({required int id, required String title})
 
   static Map<Route, PageBuilder> get $routes => …
 }
@@ -102,6 +103,10 @@ Map<Route, PageBuilder> $routes = <Type, PageBuilder>{
     (context, arguments) => AboutDialog(title: arguments[‘title’]! as String),
     transition: Cupertino,
   ),
+  Routes.product: ScreenBuilder(
+    (context, arguments) => ProductScreen(id: arguments[‘id’]! as int, title: arguments[‘title’]! as String),
+    transition: Default,
+  ),
 }
 ```
 
@@ -115,7 +120,7 @@ Map<Route, PageBuilder> $routes = <Type, PageBuilder>{
 // e.g. Add to top route
 state.push(Routes.settings());
 // e.g. Add to active nested navigation stack if exist
-state.push(Routes.product(id: 123), Routes.tabs)
+state.push(Routes.product(id: 123, title: “iPhone”), Routes.tabs)
 
 // Pop from active navigation stack
 // e.g. pop
