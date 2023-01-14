@@ -151,3 +151,14 @@ state.change((MutableIndexedState state) => state..current=…, Routes.tabs);
 ```dart
 СhangeableRoute (Change, Push, Pop) - shortcats to root state
 ```
+
+
+```dart
+Router.of(context).push(…)
+Router.of(context).change((state) => …)
+Router.of(context).push(…, Routes.name)
+Router.of(context).change((state) => …, Routes.name)
+Router.of(context).navigate(‘/a/b/c’)
+Router.of(context).pop()
+Router.of(context).state
+```
