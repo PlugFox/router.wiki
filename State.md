@@ -80,11 +80,9 @@
 
 ## Routes
 ```dart
-@sealed
-abstract class Routes {
-  Routes._();
-  static const HomeRoute get home = HomeRoute(); // RouteSettings call();
-  static const TabsRoute get tabs = TabsRoute(); // RouteSettings call([String current])
+sealed class Routes {
+  static const HomeRoute home = HomeRoute(); // RouteSettings call();
+  static const TabsRoute tabs = TabsRoute(); // RouteSettings call([String current])
   static const SettingsRoute settings = SettingsRoute(); // RouteSettings call()
   static const AboutRoute about = AboutRoute(); // RouteSettings call({required String title})
   static const ProductRoute about = ProductRoute(); // RouteSettings call({required int id, required String title})
@@ -92,6 +90,26 @@ abstract class Routes {
   static Map<Route, PageBuilder> get $routes => …
 }
 ```
+
+or 
+
+```dart
+enum Routes implements OctopusRoute {
+  home(HomeRoute()),
+  tabs(TabsRoute()),
+  settings(SettingsRoute()),
+  about(AboutRoute()),
+  product(ProductRoute());
+
+  const Routes(this._route);
+
+  final Route _route;
+
+  @override
+  String get name => _route.name;
+}
+```
+
 
 ## Page builder
 ```dart
